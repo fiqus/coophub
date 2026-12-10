@@ -2,7 +2,7 @@
 
 :link: [`coophub.io`](http://coophub.io)
 
-This web app uses the open APIs of [GitHub](https://developer.github.com/v3/), [GitLab](https://docs.gitlab.com/ee/api/README.html), [Git.coop](https://git.coop), [Codeberg](https://codeberg.org/api/swagger#/) and [0xacab](https://0xacab.org) to fetch, process and nicely display the projects/repositories of any subscribed cooperative from over the world.
+This web app uses the open APIs of [GitHub](https://developer.github.com/v3/), [GitLab](https://docs.gitlab.com/api/rest/), [Git.coop](https://git.coop), [Codeberg](https://codeberg.org/api/swagger#/) and [0xacab](https://0xacab.org) to fetch, process and nicely display the projects/repositories of any subscribed cooperative from over the world.
 
 Please note that it's strictly limited to cooperative enterprises.
 
